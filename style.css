@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+
+body {
+    background-color: black;
+}
+
+.header-nav {
+    background-color: rgb(87, 87, 129);
+    height: 70px;
+    width: 100%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+    font-size: clamp(1.2rem, 4vw, 2.5rem);
+    margin: auto;
+}
+
+/* MAIN PART  */
+
+
+/* CARD 1  */
+.main-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    background-color: black;
+    gap: 20px;
+}
+
+.div-main-card-1 {
+    background: hsla(187, 100%, 89%, 1);
+
+    background: radial-gradient(circle, hsla(187, 100%, 89%, 1) 0%, hsla(187, 100%, 89%, 1) 0%, hsla(239, 100%, 75%, 1) 100%);
+
+    background: -moz-radial-gradient(circle, hsla(187, 100%, 89%, 1) 0%, hsla(187, 100%, 89%, 1) 0%, hsla(239, 100%, 75%, 1) 100%);
+
+    background: -webkit-radial-gradient(circle, hsla(187, 100%, 89%, 1) 0%, hsla(187, 100%, 89%, 1) 0%, hsla(239, 100%, 75%, 1) 100%);
+
+    filter: progid: DXImageTransform.Microsoft.gradient(startColorstr="#C6F8FF", endColorstr="#C6F8FF", GradientType=1);
+}
+
+.div-main-card-1 {
+    width: 90%;
+    height: fit-content;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+    text-align: center;
+
+}
+
+.img-card {
+    width: clamp(180px, 50vw, 800px);
+    border-radius: 20px;
+}
+
+.img-card:hover {
+    box-shadow: 0px 0px 20px 12px #7a747491;
+    transition: all 0.1s ease-in;
+}
+
+.h2-card-1 {
+
+    font-size: clamp(24px, 4vw, 48px);
+
+}
+
+.para-card-1 {
+    font-size: clamp(16px, 1.5vw, 20px);
+}
+
+/* CARD 2 */
+.div-main-card-2 {
+    background: hsla(187, 100%, 89%, 1);
+
+    background: radial-gradient(circle, hsla(187, 100%, 89%, 1) 0%, hsla(187, 100%, 89%, 1) 0%, hsla(239, 100%, 75%, 1) 100%);
+
+    background: -moz-radial-gradient(circle, hsla(187, 100%, 89%, 1) 0%, hsla(187, 100%, 89%, 1) 0%, hsla(239, 100%, 75%, 1) 100%);
+
+    background: -webkit-radial-gradient(circle, hsla(187, 100%, 89%, 1) 0%, hsla(187, 100%, 89%, 1) 0%, hsla(239, 100%, 75%, 1) 100%);
+
+    filter: progid: DXImageTransform.Microsoft.gradient(startColorstr="#C6F8FF", endColorstr="#C6F8FF", GradientType=1);
+}
+
+.div-main-card-2 {
+    width: 90%;
+    height: fit-content;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+
+}
+
+.h2-card-2 {
+
+    font-size: clamp(24px, 4vw, 48px);
+
+}
+
+footer {
+    margin-top: 20px;
+    width: 100%;
+    height: 40px;
+    background-color: rgba(139, 139, 142, 0.535);
+    color: rgb(221, 205, 205);
+    font-weight: 500;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row;
+}
